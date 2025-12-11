@@ -1,0 +1,115 @@
+.main {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgb(234, 234, 234);
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 45px;
+  margin-left: 40px;
+}
+
+.header div {
+  display: flex;
+}
+
+.header span {
+  display: flex;
+  align-items: center;
+  color: gray;
+  height: 50px;
+}
+
+.header span p {
+  margin-left: 5px;
+  font-size: 0.9rem;
+}
+
+.header .p {
+  margin-right: 10px;
+}
+
+.button {
+  background-color: #a62626;
+  color: #fff;
+  height: 40px;
+  width: 80px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 5px;
+  margin-right: 40px;
+}
+
+.footer {
+  text-align: center;
+  direction: ltr;
+  margin-top: 100px;
+  padding-top: 10px;
+  border-top: 2px solid rgb(234, 234, 234);
+}
+
+.header .login {
+  position: relative;
+  padding: 10px;
+  color: gray;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+
+.header .login:hover {
+  background-color: rgb(241, 241, 241);
+}
+
+.header .login .box {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  height: fit-content;
+  top: 60px;
+  border-radius: 5px;
+  align-items: center;
+  background: #fff;
+  color: gray;
+  width: 209px;
+}
+.header .login .box a {
+  width: 100%;
+  transition: 0.2s ease-in;
+}
+
+.header .login .box a:hover {
+  color: #494949;
+}
+
+.header .login .box p {
+  font-size: 14px;
+  width: 100%;
+  transition: 0.2s ease-in;
+}
+
+.header .login .box .amlak {
+  margin: 30px 0;
+}
+
+.header .login .box p:hover {
+  color: #494949;
+  margin-right: 5px;
+}
+
+.header .login .box .delete {
+  margin-bottom: 10px;
+}
+
+.admin {
+margin-top: 10px;
+}
